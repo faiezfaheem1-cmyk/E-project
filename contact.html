@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact Us — BeautyOfBeaches</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="logo">BeautyOfBeaches</div>
+
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero contact-hero" style="background-image:url('https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1400&q=80')">
+        <div class="hero-inner">
+            <h1>Get in Touch</h1>
+            <p>Questions, partnership inquiries or press? We’d love to hear from you.</p>
+            <a href="#contactForm" class="btn cta">Contact Us</a>
+            <div class="hero-perks" aria-hidden="false">
+                <div class="perk"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span>Fast replies</span></div>
+                <div class="perk"><i class="fa-solid fa-globe" aria-hidden="true"></i><span>Worldwide</span></div>
+                <div class="perk"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i><span>Personalized plans</span></div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-content">
+        <div class="contact-grid">
+            <div class="contact-cards" aria-hidden="false">
+                <div class="contact-card card-email" role="group" aria-label="Email contact">
+                    <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="card-body">
+                        <h4>Email</h4>
+                        <div class="contact-line">
+                            <a href="mailto:BeautyOfBeaches@gmail.com" class="contact-link">BeautyOfBeaches@gmail.com</a>
+                            <button class="copy-btn" data-copy="BeautyOfBeaches@gmail.com" aria-label="Copy email">Copy</button>
+                        </div>
+                        <div class="card-note">Support & bookings — typically replies within 2 business days</div>
+                        <div class="copy-tooltip" aria-hidden="true">Copied!</div>
+                    </div>
+                </div>
+
+                <div class="contact-card card-phone" role="group" aria-label="Phone contact">
+                    <div class="card-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="card-body">
+                        <h4>Phone</h4>
+                        <div class="contact-line">
+                            <a href="tel:+551140000000" class="contact-link">+55 11 4000 0000</a>
+                            <button class="copy-btn" data-copy="+55 11 4000 0000" aria-label="Copy phone">Copy</button>
+                        </div>
+                        <div class="card-note">Mon–Fri, 9am–6pm</div>
+                        <div class="copy-tooltip" aria-hidden="true">Copied!</div>
+                    </div>
+                </div>
+
+                <div class="contact-card card-office">
+                    <div class="card-icon"><i class="fa-solid fa-map-marker-alt"></i></div>
+                    <div class="card-body">
+                        <h4>Office</h4>
+                        <p>Online & Social — virtual office</p>
+                        <div class="card-note">We operate globally</div>
+                    </div>
+                </div>
+
+                <div class="contact-card card-social" role="group" aria-label="Social links">
+                    <div class="card-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="card-body">
+                        <h4>Social</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram" class="social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook" class="social" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" aria-label="Twitter" class="social" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                        <div style="margin-top:8px; display:flex; gap:8px;">
+                            <a href="#" class="btn small follow-btn" role="button" aria-pressed="false" aria-label="Follow us"><i class="fa-solid fa-heart"></i><span class="btn-text">Follow</span></a>
+                            <a href="mailto:BeautyOfBeaches@gmail.com?subject=Message%20from%20site" class="btn small ghost message-btn" aria-label="Send us a message"><i class="fa-solid fa-paper-plane"></i><span class="btn-text">Message</span></a>
+                        </div>
+                        <div class="card-note">Follow for photos and live updates</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-info" style="margin-top:18px;">
+                <h3>Contact Details</h3>
+                <p>We typically reply within 2 business days. For press and partnerships, mark your message as 'PR'.</p>
+
+                <div class="map-card">
+                    <iframe title="map" src="https://maps.google.com/maps?q=beach&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" aria-hidden="false"></iframe>
+                    <div class="map-overlay">Our team is available worldwide — tap to open map</div>
+                    <a class="btn small" href="https://maps.google.com/maps?q=beach" target="_blank" rel="noopener">Open in Google Maps</a>
+                </div>
+
+                <div class="faq">
+                    <h4>Quick answers</h4>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false">How long until I get a reply?</button>
+                        <div class="faq-a" hidden>We usually answer within 2 business days. For urgent matters, call our phone number.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false">Can I request a custom itinerary?</button>
+                        <div class="faq-a" hidden>Yes — mark your message as 'Booking' and include dates and group size.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q" aria-expanded="false">Do you handle press requests?</button>
+                        <div class="faq-a" hidden>Please mark messages 'PR' — we route them to our communications team.</div>
+                    </div>
+                </div>
+
+            </div> 
+
+            <div class="form-card contact-form" aria-labelledby="contactFormTitle">
+                <h3 id="contactFormTitle">Send a message</h3>
+                <div id="successMsg" class="form-success" role="status" aria-live="polite"></div>
+                <form id="feedbackForm" novalidate>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="Your full name" aria-required="true" minlength="2" />
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="you@example.com" aria-required="true" />
+
+                    <label for="reason">Reason</label>
+                    <select id="reason" aria-label="Reason for contact">
+                        <option value="general">General</option>
+                        <option value="booking">Booking</option>
+                        <option value="partnership">Partnership</option>
+                        <option value="press">Press</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="6" required placeholder="How can we help?" aria-required="true"></textarea>
+
+                    <div class="note">Office hours: Mon-Fri, 9am–6pm</div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="btn cancel">Reset</button>
+                        <button type="submit" class="btn submit">Send Message</button>
+                    </div>
+                </form>
+                <div class="privacy-note">By submitting you agree to our <a href="#">Privacy Policy</a>.</div>
+            </div> 
+        </div>
+    </main>
+
+       <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- reuse footer -->
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <!-- same footer content as other pages (omitted for brevity) -->
+            <div class="footer-top">
+                <div class="top-left"><div class="logo-block"><div class="footer-logo"><span class="brand">BeautyOfBeaches</span></div></div></div>
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col"><h4>Purpose</h4><ul><li><a href="#">Traveling</a></li></ul></div>
+                    <div class="col"><h4>Website</h4><ul><li><a href="index.html">Home</a></li></ul></div>
+                    <div class="col"><h4>Contact Us</h4><ul class="contact-list"><li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span></li></ul></div>
+                </div>
+            </div>
+            <div class="footer-divider light" aria-hidden="true"></div>
+            <div class="footer-bottom"><div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div></div>
+        </div>
+    </footer>
+
+    <script src="js/gallery-slider.js"></script>
+    <script>
+        // Contact form: client-side validation and success feedback
+        (function(){
+            const form = document.getElementById('feedbackForm');
+            const success = document.getElementById('successMsg');
+            if(!form) return;
+
+            form.addEventListener('submit', (e)=>{
+                e.preventDefault();
+                // simple validation
+                const name = document.getElementById('name');
+                const email = document.getElementById('email');
+                const message = document.getElementById('message');
+                if(!name.value.trim() || !email.value.trim() || !message.value.trim()){
+                    success.className = 'form-success form-error';
+                    success.textContent = 'Please complete all required fields.';
+                    name.focus();
+                    return;
+                }
+                // fake send
+                success.className = 'form-success';
+                success.innerHTML = '<strong>Thanks! </strong> We received your message and will reply within 2 business days.';
+                form.reset();
+                // keep message visible for a few seconds then clear
+                setTimeout(()=>{ success.textContent = ''; }, 6000);
+            });
+
+            // FAQ toggles
+            document.querySelectorAll('.faq-q').forEach(btn =>{
+                btn.addEventListener('click', ()=>{
+                    const expanded = btn.getAttribute('aria-expanded') === 'true';
+                    btn.setAttribute('aria-expanded', String(!expanded));
+                    const a = btn.nextElementSibling;
+                    if(a) { a.hidden = expanded; }
+                });
+            });
+
+            // Copy-to-clipboard for email/phone with accessible announcement & tooltip
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const text = btn.getAttribute('data-copy') || '';
+                    try {
+                        await navigator.clipboard.writeText(text);
+                        const card = btn.closest('.contact-card');
+                        const tip = card?.querySelector('.copy-tooltip');
+                        if(tip){ tip.setAttribute('aria-hidden','false'); tip.classList.add('show'); setTimeout(()=>{ tip.classList.remove('show'); tip.setAttribute('aria-hidden','true'); }, 1600); }
+                        // live region
+                        let live = document.getElementById('copyLive');
+                        if(!live){ live = document.createElement('div'); live.id='copyLive'; live.setAttribute('aria-live','polite'); live.style.position='absolute'; live.style.left='-9999px'; document.body.appendChild(live); }
+                        live.textContent = `${text} copied to clipboard`;
+                    } catch(e){ console.warn('copy failed', e); }
+                });
+            });
+
+            // Follow button behavior (toggle + persist)
+            document.querySelectorAll('.follow-btn').forEach(btn =>{
+                // restore on load
+                try{
+                    const saved = JSON.parse(localStorage.getItem('followed') || 'false');
+                    if(saved){ btn.classList.add('following'); btn.setAttribute('aria-pressed','true'); const t = btn.querySelector('.btn-text'); if(t) t.textContent = 'Following ✓'; }
+                }catch(e){}
+
+                btn.addEventListener('click', (e)=>{
+                    e.preventDefault();
+                    const pressed = btn.getAttribute('aria-pressed') === 'true';
+                    btn.setAttribute('aria-pressed', String(!pressed));
+                    const txt = btn.querySelector('.btn-text');
+                    if(!pressed){
+                        btn.classList.add('following');
+                        txt.textContent = 'Following ✓';
+                    } else {
+                        btn.classList.remove('following');
+                        txt.textContent = 'Follow';
+                    }
+                    try{ localStorage.setItem('followed', JSON.stringify(!pressed)); }catch(e){}
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

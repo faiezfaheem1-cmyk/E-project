@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — BeautyOfBeaches</title>
+    <meta name="description" content="About BeautyOfBeaches — mission, team and values.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="logo">BeautyOfBeaches</div>
+
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero about-hero" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80')">
+        <div class="hero-inner">
+            <h1>About BeautyOfBeaches</h1>
+            <p class="hero-sub">Curating the world's most beautiful shorelines, stories and photos — travel thoughtfully, travel beautifully.</p>
+            <div class="hero-actions">
+                <a href="gallery.html" class="btn cta">Explore the Gallery</a>
+                <a href="contact.html" class="btn get-in-touch" aria-label="Contact us">Get in touch</a>
+            </div>
+            <div class="hero-accent" aria-hidden="true">Our Story • Our Values • Our Team</div>
+        </div>
+        <!-- decorative wave -->
+        <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="display:block; width:100%; height:64px; margin-top:-6px"><path fill="rgba(255,255,255,0.10)" d="M0,32 C360,96 720,0 1440,48 L1440 80 L0 80 Z"></path></svg>
+    </section>
+
+    <section class="stats-row">
+        <div class="stats-wrap">
+            <div class="stat">
+                <div class="stat-num">120+</div>
+                <div class="stat-label">Destinations</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">9.8k</div>
+                <div class="stat-label">Photos</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">18k</div>
+                <div class="stat-label">Happy Travelers</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">6</div>
+                <div class="stat-label">Years Exploring</div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-content">
+        <section class="info-section">
+            <div class="info-grid">
+                <article class="info-tile">
+                    <h3>Our Mission</h3>
+                    <p>To inspire travellers with authentic, beautiful content and make beach travel accessible and responsible.</p>
+                </article>
+                <article class="info-tile">
+                    <h3>What We Do</h3>
+                    <p>We curate photo-led travel guides, reviews, and local tips to help you plan memorable beach getaways.</p>
+                </article>
+                <article class="info-tile">
+                    <h3>Sustainability</h3>
+                    <p>We promote responsible travel, local conservation efforts, and community-driven tourism initiatives.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2 style="margin-top:28px;">Meet the Team</h2>
+            <div class="team-grid" role="list">
+                <div class="team-card" role="listitem">
+                    <div class="team-photo-wrap">
+                        <img class="team-photo" loading="lazy" src="https://imgcap.capturetheatlas.com/wp-content/uploads/2024/03/Dan-Zafra-Capture-the-Atlas-2.jpg" alt="Maria Gomez">
+                        <div class="team-overlay">
+                            <a href="#" aria-label="Instagram - Maria" class="social"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter - Maria" class="social"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-meta">
+                        <h4>Chris Awan</h4>
+                        <div class="role">Founder & Photographer</div>
+                    </div>
+                </div>
+
+                <div class="team-card" role="listitem">
+                    <div class="team-photo-wrap">
+                        <img class="team-photo" loading="lazy" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80" alt="Jonas Reed">
+                        <div class="team-overlay">
+                            <a href="#" aria-label="LinkedIn - Jonas" class="social"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" aria-label="Twitter - Jonas" class="social"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-meta">
+                        <h4>Jonas Reed</h4>
+                        <div class="role">Editor & Guide</div>
+                    </div>
+                </div>
+
+                <div class="team-card" role="listitem">
+                    <div class="team-photo-wrap">
+                        <img class="team-photo" loading="lazy" src="https://img.freepik.com/free-photo/man-traveling-alone-montenegro_23-2149040717.jpg?semt=ais_hybrid&w=740&q=80" alt="Leah Kim">
+                        <div class="team-overlay">
+                            <a href="#" aria-label="Instagram - Leah" class="social"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn - Leah" class="social"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-meta">
+                        <h4>Leah Kim</h4>
+                        <div class="role">Community Lead</div>
+                    </div>
+                </div>
+
+                <div class="team-card" role="listitem">
+                    <div class="team-photo-wrap">
+                        <img class="team-photo" loading="lazy" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="Carlos Mendes">
+                        <div class="team-overlay">
+                            <a href="#" aria-label="LinkedIn - Carlos" class="social"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram - Carlos" class="social"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-meta">
+                        <h4>Carlos Mendes</h4>
+                        <div class="role">Operations & Logistics</div>
+                    </div>
+                </div>
+            </div> 
+        </section>
+
+        <section class="testimonials">
+            <h2>Traveler Stories</h2>
+            <div class="test-wrap">
+                <button class="test-prev" aria-label="Previous testimonial">‹</button>
+                <div class="test-grid" role="list">
+                    <div class="test-card" data-index="0" role="listitem">
+                        <blockquote>"Hidden Cove was a dream — crystalline waters and quiet beaches. A perfect escape."</blockquote>
+                        <div class="test-meta"><strong>— Emma</strong><span class="stars">★★★★★</span></div>
+                    </div>
+                    <div class="test-card" data-index="1" role="listitem">
+                        <blockquote>"The guides knew the best spots for photos and local food. Highly recommended."</blockquote>
+                        <div class="test-meta"><strong>— Liam</strong><span class="stars">★★★★☆</span></div>
+                    </div>
+                    <div class="test-card" data-index="2" role="listitem">
+                        <blockquote>"A wonderful experience; perfect planning and beautiful places."</blockquote>
+                        <div class="test-meta"><strong>— Sophia</strong><span class="stars">★★★★★</span></div>
+                    </div>
+                </div>
+                <button class="test-next" aria-label="Next testimonial">›</button>
+            </div>
+        </section> 
+
+        <div style="text-align:center; margin:34px 0;">
+            <a href="contact.html" class="btn get-in-touch">Get in touch</a>
+            <a href="gallery.html" class="btn cta">See our best shots</a>
+        </div>
+    </main>
+
+     <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- reuse footer -->
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <!-- Top area -->
+            <div class="footer-top">
+                <div class="top-left">
+                    <div class="logo-block">
+                        <div class="footer-logo">
+                            <span class="brand">BeautyOfBeaches</span>
+                        </div>
+                        <div class="logo-divider" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+
+            <!-- Middle area -->
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col">
+                        <h4>Purpose</h4>
+                        <ul>
+                            <li><a href="#">Traveling</a></li>
+                            <li><a href="#">Information</a></li>
+                            <li><a href="#">Awareness</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Website</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-list">
+                            <li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span>
+                            </li>
+                            <li><span class="ci phone" aria-hidden="true">☎</span><span>+55 11 4000 0000</span></li>
+                            <li><span class="ci pin" aria-hidden="true">📍</span><span>On Social Media</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-controls" aria-hidden="false">
+                    <button class="lang-pill" aria-label="Select language">
+                        <span class="globe" aria-hidden="true">🌐</span>
+                        <span class="lang">PT‑BR</span>
+                        <span class="caret" aria-hidden="true">▾</span>
+                    </button>
+
+                    <div class="social-row" aria-label="Redes sociais">
+                        <a class="social-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider light" aria-hidden="true"></div>
+
+            <!-- Bottom area -->
+            <div class="footer-bottom">
+                <div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms and conditions</a>
+                    <a href="#">Privacy and policies</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/gallery-slider.js"></script>
+    <script>
+        // About page: testimonial rotation & team reveal
+        (function(){
+            // testimonial carousel
+            const cards = Array.from(document.querySelectorAll('.test-card'));
+            if(cards.length){
+                let idx = 0;
+                const show = (i)=>{
+                    cards.forEach((c, j)=> c.classList.toggle('active', j===i));
+                };
+                show(idx);
+                const next = ()=>{ idx = (idx+1) % cards.length; show(idx); };
+                const prev = ()=>{ idx = (idx-1 + cards.length) % cards.length; show(idx); };
+                const nextBtn = document.querySelector('.test-next');
+                const prevBtn = document.querySelector('.test-prev');
+                if(nextBtn) nextBtn.addEventListener('click', next);
+                if(prevBtn) prevBtn.addEventListener('click', prev);
+                let t = setInterval(next, 4500);
+                // pause on hover
+                const wrap = document.querySelector('.test-wrap');
+                if(wrap){ wrap.addEventListener('mouseenter', ()=>clearInterval(t)); wrap.addEventListener('mouseleave', ()=>t = setInterval(next,4500)); }
+            }
+
+            // team reveal on scroll
+            const teams = document.querySelectorAll('.team-card');
+            const obs = new IntersectionObserver((entries)=>{
+                entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('reveal','visible'); });
+            },{ threshold: .18 });
+            teams.forEach(t => obs.observe(t));
+        })();
+    </script>
+</body>
+
+</html>

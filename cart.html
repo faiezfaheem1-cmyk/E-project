@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cart — BeautyOfBeaches</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="logo">BeautyOfBeaches</div>
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main style="max-width:1000px;margin:30px auto;padding:0 20px; margin-top: 200px;">
+        <h1>Your Cart</h1>
+        <div id="cartArea" style="margin-top:18px;display:flex;flex-direction:column;gap:12px"></div>
+        <div id="cartFooter" style="margin-top:20px;display:flex;justify-content:space-between;align-items:center">
+            <div id="total" style="font-weight:700;font-size:18px">Total: $0</div>
+            <div>
+                <button id="clearCart" class="btn cancel">Clear</button>
+                <button id="checkout" class="btn submit">Checkout</button>
+            </div>
+        </div>
+    </main>
+
+       <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+
+    <!-- footer start/ -->
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <!-- Top area -->
+            <div class="footer-top">
+                <div class="top-left">
+                    <div class="logo-block">
+                        <div class="footer-logo">
+                            <span class="brand">BeautyOfBeaches</span>
+                        </div>
+                        <div class="logo-divider" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+
+            <!-- Middle area -->
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col">
+                        <h4>Purpose</h4>
+                        <ul>
+                            <li><a href="#">Traveling</a></li>
+                            <li><a href="#">Information</a></li>
+                            <li><a href="#">Awareness</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Website</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Categories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-list">
+                            <li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span>
+                            </li>
+                            <li><span class="ci phone" aria-hidden="true">☎</span><span>+55 11 4000 0000</span></li>
+                            <li><span class="ci pin" aria-hidden="true">📍</span><span>On Social Media</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-controls" aria-hidden="false">
+                    <button class="lang-pill" aria-label="Select language">
+                        <span class="globe" aria-hidden="true">🌐</span>
+                        <span class="lang">PT‑BR</span>
+                        <span class="caret" aria-hidden="true">▾</span>
+                    </button>
+
+                    <div class="social-row" aria-label="Redes sociais">
+                        <a class="social-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider light" aria-hidden="true"></div>
+
+            <!-- Bottom area -->
+            <div class="footer-bottom">
+                <div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms and conditions</a>
+                    <a href="#">Privacy and policies</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--footer end -->
+    <script>
+        function renderCart() {
+            const c = JSON.parse(localStorage.getItem('cart') || '[]');
+            const area = document.getElementById('cartArea'); area.innerHTML = '';
+            if (!c.length) { area.innerHTML = '<div style="padding:18px;background:#fff;border-radius:10px;">Your cart is empty.</div>'; document.getElementById('total').textContent = 'Total: $0'; updateCount(); return; }
+            c.forEach((item, idx) => {
+                const el = document.createElement('div'); el.style.background = '#fff'; el.style.padding = '12px'; el.style.borderRadius = '8px'; el.style.display = 'flex'; el.style.alignItems = 'center'; el.style.justifyContent = 'space-between';
+                el.innerHTML = `<div style="display:flex;gap:12px;align-items:center"><img src="${item.img}" style="width:84px;height:64px;object-fit:cover;border-radius:8px"><div><div style="font-weight:700">${item.title}</div><div style="color:#475569">$${item.price} x <input data-idx="${idx}" class="qtyInput" type="number" value="${item.qty}" min="1" style="width:60px;padding:6px;border-radius:6px;border:1px solid #e5e7eb"></div></div></div><div><button data-idx="${idx}" class="btn cancel removeBtn">Remove</button></div>`;
+                area.appendChild(el);
+            });
+            const total = c.reduce((s, i) => s + (i.price * (i.qty || 1)), 0);
+            document.getElementById('total').textContent = `Total: $${total}`;
+            updateCount();
+        }
+        function updateCount() { const c = JSON.parse(localStorage.getItem('cart') || '[]'); const cnt = c.reduce((s, i) => s + (i.qty || 1), 0); document.querySelectorAll('#cartCount').forEach(el => el.textContent = cnt); }
+        document.addEventListener('click', (e) => { if (e.target.matches('.removeBtn')) { const idx = Number(e.target.dataset.idx); const c = JSON.parse(localStorage.getItem('cart') || '[]'); c.splice(idx, 1); localStorage.setItem('cart', JSON.stringify(c)); renderCart(); } if (e.target.matches('#clearCart')) { localStorage.setItem('cart', '[]'); renderCart(); } });
+        document.addEventListener('change', (e) => { if (e.target.matches('.qtyInput')) { const idx = Number(e.target.dataset.idx); const val = Math.max(1, Number(e.target.value)); const c = JSON.parse(localStorage.getItem('cart') || '[]'); c[idx].qty = val; localStorage.setItem('cart', JSON.stringify(c)); renderCart(); } });
+        document.getElementById('checkout').addEventListener('click', () => { alert('Checkout simulated — thank you!'); localStorage.setItem('cart', '[]'); renderCart(); });
+        renderCart();
+    </script>
+</body>
+
+</html>

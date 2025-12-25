@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery — BeautyOfBeaches</title>
+    <meta name="description" content="Poster-style gallery of stunning beaches from around the world.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link active" aria-current="page">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="/about.html" class="nav-link">About</a></li>
+                <li><a href="/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="logo">BeautyOfBeaches</div>
+
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="poster-hero">
+        <div>
+            <h1>Poster Gallery</h1>
+            <p>Browse curated poster-style images—click any image to view larger.</p>
+            <div class="hero-actions">
+                <a href="#poster-grid" class="btn get-in-touch">Explore Best Shots</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="filter-row">
+        <div class="chip active" data-filter="all">All</div>
+        <div class="chip" data-filter="north">North</div>
+        <div class="chip" data-filter="east">East</div>
+        <div class="chip" data-filter="west">West</div>
+        <div class="chip" data-filter="south">South</div>
+    </div>
+
+    <section id="poster-grid" class="poster-grid" aria-label="Poster gallery">
+        <!-- Example posters; large posters feel like posters, smaller are tiles -->
+        <article class="poster-card large" data-region="north" tabindex="0" data-title="Cliffs at Dawn" data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80" alt="Cliffs at Dawn">
+            <div class="poster-overlay">
+                <span class="poster-badge">North</span>
+                <h3>Cliffs at Dawn</h3>
+                <p>Monumental cliffs and golden light.</p>
+                <div class="poster-actions"><button class="download-btn" aria-label="Download image"><i class="fa-solid fa-download" aria-hidden="true"></i></button></div>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="east" tabindex="0" data-title="Golden Sands" data-src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80" alt="Golden Sands">
+            <div class="poster-overlay">
+                <span class="poster-badge">East</span>
+                <h3>Golden Sands</h3>
+                <p>Shallow waters, long shores.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="west" tabindex="0" data-title="Sunset Surf" data-src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=80" alt="Sunset Surf">
+            <div class="poster-overlay">
+                <span class="poster-badge">West</span>
+                <h3>Sunset Surf</h3>
+                <p>Waves and warm colors.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="south" tabindex="0" data-title="Palm Beach" data-src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1200&q=80" alt="Palm Beach">
+            <div class="poster-overlay">
+                <span class="poster-badge">South</span>
+                <h3>Palm Beach</h3>
+                <p>Shaded beaches and swaying palms.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="north" tabindex="0" data-title="Hidden Cove" data-src="https://images.unsplash.com/photo-1455573018487-5cc40b6d2797?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://www.shutterstock.com/image-photo/stunning-view-waves-crashing-on-260nw-2539994063.jpg" alt="Hidden Cove">
+            <div class="poster-overlay">
+                <span class="poster-badge">North</span>
+                <h3>Hidden Cove</h3>
+                <p>Tucked-away pockets of sand.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="east" tabindex="0" data-title="Boardwalk Nights" data-src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&w=1200&q=80" alt="Boardwalk Nights">
+            <div class="poster-overlay">
+                <span class="poster-badge">East</span>
+                <h3>Boardwalk Nights</h3>
+                <p>Markets and seaside charm.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="west" tabindex="0" data-title="Coastal Town" data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" alt="Coastal Town">
+            <div class="poster-overlay">
+                <span class="poster-badge">West</span>
+                <h3>Coastal Town</h3>
+                <p>Promenades and seafood.</p>
+            </div>
+        </article>
+
+        <article class="poster-card" data-region="south" tabindex="0" data-title="Island Hopping" data-src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80" alt="Island Hopping">
+            <div class="poster-overlay">
+                <span class="poster-badge">South</span>
+                <h3>Island Hopping</h3>
+                <p>Snorkel and explore nearby isles.</p>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- Lightbox markup (hidden until used) -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="lightbox-content" role="document">
+            <button class="lightbox-close" aria-label="Close">✕</button>
+            <button class="lightbox-nav prev" aria-label="Previous">‹</button>
+            <img src="" alt="">
+            <button class="lightbox-nav next" aria-label="Next">›</button>
+            <div class="lightbox-footer">
+                <div class="lightbox-caption"></div>
+                <div class="lightbox-actions">
+                    <button class="download-btn lb-download" aria-label="Download image"><i class="fa-solid fa-download" aria-hidden="true"></i> <span class="dl-text">Download</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer (same as other pages) -->
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <div class="footer-top">
+                <div class="top-left">
+                    <div class="logo-block">
+                        <div class="footer-logo">
+                            <span class="brand">BeautyOfBeaches</span>
+                        </div>
+                        <div class="logo-divider" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col">
+                        <h4>Purpose</h4>
+                        <ul>
+                            <li><a href="#">Traveling</a></li>
+                            <li><a href="#">Information</a></li>
+                            <li><a href="#">Awareness</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Website</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Categories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-list">
+                            <li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span>
+                            </li>
+                            <li><span class="ci phone" aria-hidden="true">☎</span><span>+55 11 4000 0000</span></li>
+                            <li><span class="ci pin" aria-hidden="true">📍</span><span>On Social Media</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-controls" aria-hidden="false">
+                    <button class="lang-pill" aria-label="Select language">
+                        <span class="globe" aria-hidden="true">🌐</span>
+                        <span class="lang">EN</span>
+                        <span class="caret" aria-hidden="true">▾</span>
+                    </button>
+
+                    <div class="social-row" aria-label="Social">
+                        <a class="social-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider light" aria-hidden="true"></div>
+
+            <div class="footer-bottom">
+                <div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms and conditions</a>
+                    <a href="#">Privacy and policies</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/gallery-slider.js"></script>
+    <script>
+        // header scrolled effect
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) header.classList.add('scrolled'); else header.classList.remove('scrolled');
+        });
+
+        // Poster grid interactions: filter and lightbox
+        (function(){
+            const chips = document.querySelectorAll('.chip');
+            const cards = document.querySelectorAll('.poster-card');
+
+            chips.forEach(chip => chip.addEventListener('click', ()=>{
+                chips.forEach(c=>c.classList.remove('active'));
+                chip.classList.add('active');
+                const f = chip.getAttribute('data-filter');
+                cards.forEach(card=>{
+                    if (f === 'all' || card.getAttribute('data-region') === f) card.style.display = '';
+                    else card.style.display = 'none';
+                });
+            }));
+
+            // Lightbox wiring
+            const lightbox = document.getElementById('lightbox');
+            const lbImg = lightbox.querySelector('img');
+            const lbCaption = lightbox.querySelector('.lightbox-caption');
+            const lbClose = lightbox.querySelector('.lightbox-close');
+            let currentIndex = -1;
+            const visibleCards = ()=>[...document.querySelectorAll('.poster-card')].filter(c=>c.style.display !== 'none');
+
+            function openLightbox(index){
+                const cardsArr = visibleCards();
+                const card = cardsArr[index];
+                if(!card) return;
+                const src = card.getAttribute('data-src');
+                const title = card.getAttribute('data-title');
+                lbImg.src = src;
+                lbImg.alt = title || '';
+                lbCaption.textContent = title || '';
+                // set download target
+                const lbDownload = document.querySelector('.lb-download');
+                if(lbDownload){ lbDownload.setAttribute('data-src', src || ''); lbDownload.setAttribute('data-title', title || 'image'); }
+                // show lightbox
+                lightbox.classList.add('open');
+                lightbox.setAttribute('aria-hidden','false');
+                currentIndex = index;
+                // manage prev/next visibility
+                const prevBtn = document.querySelector('.lightbox-nav.prev');
+                const nextBtn = document.querySelector('.lightbox-nav.next');
+                if(prevBtn) prevBtn.disabled = (index <= 0);
+                if(nextBtn) nextBtn.disabled = (index >= (cardsArr.length -1));
+                // focus
+                document.querySelector('.lightbox-close')?.focus();
+            }
+
+            function closeLightbox(){
+                lightbox.classList.remove('open');
+                lightbox.setAttribute('aria-hidden','true');
+                lbImg.src = '';
+                currentIndex = -1;
+            }
+
+            // lightbox nav buttons
+            document.querySelector('.lightbox-nav.prev')?.addEventListener('click', ()=>{ const prev = currentIndex -1; if(prev >=0) openLightbox(prev); });
+            document.querySelector('.lightbox-nav.next')?.addEventListener('click', ()=>{ const next = currentIndex +1; if(next < visibleCards().length) openLightbox(next); });
+
+            // lightbox download button
+            document.querySelector('.lb-download')?.addEventListener('click', function(e){ e.stopPropagation(); const src = this.getAttribute('data-src'); const title = this.getAttribute('data-title'); startDownload(src, title); });
+
+            // poster reveal on scroll
+            const posters = document.querySelectorAll('.poster-card');
+            try{
+                const popObs = new IntersectionObserver((entries)=>{ entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('reveal','visible'); popObs.unobserve(en.target); } }); },{ threshold: 0.12 });
+                posters.forEach(p=>popObs.observe(p));
+            }catch(e){}
+
+            // keyboard shortcuts for lightbox when open
+            document.addEventListener('keydown',(e)=>{
+                if(lightbox.classList.contains('open')){
+                    if(e.key === 'ArrowRight'){ const next = currentIndex +1; if(next < visibleCards().length) openLightbox(next); }
+                    if(e.key === 'ArrowLeft'){ const prev = currentIndex -1; if(prev >=0) openLightbox(prev); }
+                    if(e.key === 'd' || (e.key === 'D')){ // quick download
+                        const src = document.querySelector('.lb-download')?.getAttribute('data-src'); const title = document.querySelector('.lb-download')?.getAttribute('data-title'); startDownload(src, title);
+                    }
+                }
+            });
+
+            // update startDownload to show success mini-toast
+            const _startDownload = startDownload;
+            function startDownload(url, title){
+                if(!url) return alert('Image URL not available');
+                const filename = (title || 'image').toLowerCase().replace(/[^a-z0-9]+/g,'-') + '.jpg';
+                try{ if(window.showMiniToast) window.showMiniToast({title:'Starting download...', img:url}); }catch(e){}
+                fetch(url, {mode:'cors'})
+                    .then(r => { if(!r.ok) throw new Error('Network response was not ok'); return r.blob(); })
+                    .then(blob => {
+                        const link = document.createElement('a');
+                        link.href = URL.createObjectURL(blob);
+                        link.download = filename;
+                        document.body.appendChild(link);
+                        link.click();
+                        try{ if(window.showMiniToast) window.showMiniToast({title:'Saved to Downloads', img:url}); }catch(e){}
+                        setTimeout(()=>{ URL.revokeObjectURL(link.href); link.remove(); }, 1500);
+                    })
+                    .catch(err => {
+                        console.warn('Download failed, opening in new tab', err);
+                        try{ if(window.showMiniToast) window.showMiniToast({title:'Download failed', img:''}); }catch(e){}
+                        window.open(url, '_blank', 'noopener');
+                    });
+            }
+
+            document.addEventListener('click', (e)=>{
+                const card = e.target.closest('.poster-card');
+                if(card){
+                    const idx = visibleCards().indexOf(card);
+                    openLightbox(idx);
+                }
+            });
+
+            lbClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e)=>{ if(e.target === lightbox) closeLightbox(); });
+            document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeLightbox(); if(e.key === 'ArrowRight'){ const next = currentIndex +1; if(next < visibleCards().length) openLightbox(next); } if(e.key === 'ArrowLeft'){ const prev = currentIndex -1; if(prev >=0) openLightbox(prev); } });
+
+            // keyboard open on focused card
+            document.querySelectorAll('.poster-card').forEach((c, i)=> c.addEventListener('keydown', (e)=>{ if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); const idx = visibleCards().indexOf(c); openLightbox(idx); }}));
+
+            // add download buttons to each poster (inject into overlay)
+            document.querySelectorAll('.poster-card').forEach(card => {
+                const overlay = card.querySelector('.poster-overlay');
+                if(!overlay) return;
+                // don't add if page already contains actions for this overlay
+                if(overlay.querySelector('.poster-actions')) return;
+                const src = card.getAttribute('data-src') || (card.querySelector('img') && card.querySelector('img').src);
+                const title = card.getAttribute('data-title') || 'image';
+                const act = document.createElement('div');
+                act.className = 'poster-actions';
+                const dbtn = document.createElement('button');
+                dbtn.className = 'download-btn';
+                dbtn.setAttribute('data-src', src);
+                dbtn.setAttribute('data-title', title);
+                dbtn.setAttribute('aria-label', `Download ${title}`);
+                dbtn.innerHTML = '<i class="fa-solid fa-download" aria-hidden="true"></i><span class="dl-text">Download</span>';
+                dbtn.addEventListener('click', (e)=>{
+                    e.stopPropagation();
+                    startDownload(dbtn.getAttribute('data-src'), dbtn.getAttribute('data-title'));
+                });
+                act.appendChild(dbtn);
+                overlay.appendChild(act);
+            });
+
+            // download helper: fetch blob and trigger download, fallback to opening in new tab
+            function startDownload(url, title){
+                if(!url) return alert('Image URL not available');
+                const filename = (title || 'image').toLowerCase().replace(/[^a-z0-9]+/g,'-') + '.jpg';
+                try{ if(window.showMiniToast) window.showMiniToast({title:'Starting download...', img:url}); }catch(e){}
+                fetch(url, {mode:'cors'})
+                    .then(r => { if(!r.ok) throw new Error('Network response was not ok'); return r.blob(); })
+                    .then(blob => {
+                        const link = document.createElement('a');
+                        link.href = URL.createObjectURL(blob);
+                        link.download = filename;
+                        document.body.appendChild(link);
+                        link.click();
+                        setTimeout(()=>{ URL.revokeObjectURL(link.href); link.remove(); }, 1500);
+                    })
+                    .catch(err => {
+                        console.warn('Download failed, opening in new tab', err);
+                        window.open(url, '_blank', 'noopener');
+                    });
+            }
+        })();
+    </script>
+</body>
+</html>

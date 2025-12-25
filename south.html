@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South Beaches — BeautyOfBeaches</title>
+    <meta name="description" content="Sun-drenched southern beaches and tropical escapes with palm-lined shores.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link active" aria-current="page">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="/about.html" class="nav-link">About</a></li>
+                <li><a href="/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="logo">BeautyOfBeaches</div>
+
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="region-hero" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80')">
+        <div class="overlay"></div>
+        <div class="region-content reveal">
+            <h1>Southern Tropics & Palm-Lined Shores</h1>
+            <p class="hero-sub">Sun-drenched beaches, palm-lined shores and island escapes — your tropical holiday begins here.</p>
+            <div class="hero-actions">
+                <a href="#region-gallery" class="btn cta">View Highlights</a>
+                <a href="contact.html" class="btn book-cta">Book a Stay</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="region-facts">
+        <div class="facts-wrap">
+            <div class="fact"><strong>Best time</strong><span>Nov – Apr</span></div>
+            <div class="fact"><strong>Highlights</strong><span>Resorts & Snorkel</span></div>
+            <div class="fact"><strong>Accessibility</strong><span>Flights & Ferries</span></div>
+        </div>
+    </section>
+
+    <section id="region-gallery" class="reveal">
+        <div class="region-grid">
+            <div class="region-card">
+                <div class="img-wrap">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=60" alt="Tropical Retreats">
+                    <span class="badge">Relax</span>
+                </div>
+                <h3>Tropical Retreats</h3>
+                <p>Resorts and private coves where you can unwind with ocean views and spa treatments.</p>
+                <div class="card-cta"><a class="btn small book-cta" href="booking.html?title=Tropical%20Retreats&price=199&img=https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=60">Book</a></div>
+            </div>
+            <div class="region-card">
+                <div class="img-wrap">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=60" alt="Palm Beaches">
+                </div>
+                <h3>Palm Beaches</h3>
+                <p>Shaded beaches lined with swaying palms and calm, warm waters for swimming.</p>
+                <div class="card-cta"><a class="btn small book-cta" href="booking.html?title=Palm%20Beaches&price=139&img=https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=60">Book</a></div>
+            </div>
+            <div class="region-card">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=60" alt="Island Hopping">
+                </div>
+                <h3>Island Hopping</h3>
+                <p>Explore nearby islands for snorkeling, day trips, and nature escapes.</p>
+                <div class="card-cta"><a class="btn small book-cta" href="booking.html?title=Island%20Hopping&price=129&img=https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=60">Book</a></div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="region-cta">
+        <a class="btn cta" href="index.html">Back to Home</a>
+    </div>
+
+       <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <div class="footer-top">
+                <div class="top-left">
+                    <div class="logo-block">
+                        <div class="footer-logo">
+                            <span class="brand">BeautyOfBeaches</span>
+                        </div>
+                        <div class="logo-divider" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col">
+                        <h4>Purpose</h4>
+                        <ul>
+                            <li><a href="#">Traveling</a></li>
+                            <li><a href="#">Information</a></li>
+                            <li><a href="#">Awareness</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Website</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Categories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-list">
+                            <li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span>
+                            </li>
+                            <li><span class="ci phone" aria-hidden="true">☎</span><span>+55 11 4000 0000</span></li>
+                            <li><span class="ci pin" aria-hidden="true">📍</span><span>On Social Media</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-controls" aria-hidden="false">
+                    <button class="lang-pill" aria-label="Select language">
+                        <span class="globe" aria-hidden="true">🌐</span>
+                        <span class="lang">EN</span>
+                        <span class="caret" aria-hidden="true">▾</span>
+                    </button>
+
+                    <div class="social-row" aria-label="Social">
+                        <a class="social-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider light" aria-hidden="true"></div>
+
+            <div class="footer-bottom">
+                <div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms and conditions</a>
+                    <a href="#">Privacy and policies</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/gallery-slider.js"></script>
+    <script>
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+        document.querySelectorAll('.btn.cta').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const href = btn.getAttribute('href');
+                if (!href || !href.startsWith('#')) return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign Up — BeautyOfBeaches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                </li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="logo">BeautyOfBeaches</div>
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80')">
+        <div class="hero-inner">
+            <h1>Create your account</h1>
+            <p>Join our community — save favorites and book with ease.</p>
+        </div>
+    </section>
+
+    <main class="page-content auth-page">
+        <div class="form-card">
+            <h3>Create an account</h3>
+            <form id="signUpForm">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="reset" class="btn cancel">Reset</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+            <div class="switch">Already have an account? <a href="login.html">Sign in</a></div>
+        </div>
+    </main>
+
+    <footer class="site-footer"> <!-- minimal footer -->
+        <div class="footer-card"><div class="footer-bottom"><div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div></div></div>
+    </footer>
+
+    <script src="js/gallery-slider.js"></script>
+</body>
+</html>

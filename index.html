@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyOfBeaches</title>
+    <meta name="description" content="Discover stunning beaches around the world — guides, photos, and travel tips.">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8F%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="transparent">
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link">Categories &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="north.html" class="dropdown-link">North</a></li>
+                        <li><a href="west.html" class="dropdown-link">West</a></li>
+                        <li><a href="east.html" class="dropdown-link">East</a></li>
+                        <li><a href="south.html" class="dropdown-link">South</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="logo">BeautyOfBeaches</div>
+
+            <div class="nav-right">
+                <a href="cart.html" class="btn cart">Cart (<span id="cartCount">0</span>)</a>
+                <button id="openSignUp" class="btn signup">Sign Up</button>
+                <button id="openLogin" class="btn login">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <!-- IMAGE SLIDER -->
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('derek-thomson-TWoL-QCZubY-unsplash.jpg');"></div>
+            <div class="slide" style="background-image: url('matt-hardy-6ArTTluciuA-unsplash.jpg');"></div>
+            <div class="slide" style="background-image: url('camille-minouflet-d7M5Xramf8g-unsplash.jpg');"></div>
+            <div class="slide" style="background-image: url('river.jpg');"></div>
+            <div class="slide" style="background-image: url('sean-oulashin-KMn4VEeEPR8-unsplash.jpg');"></div>
+        </div>
+
+        <!-- HERO CONTENT -->
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Explore <span class="accent">stunning</span> beaches across the globe</h1>
+            <p class="hero-lead">Find hidden coves, pristine white sands, and turquoise waters — curated guides, local
+                tips, and easy booking to plan your ideal beach escape.</p>
+            <div class="hero-actions">
+                <a href="#gallery" class="btn cta" aria-label="Explore gallery">Explore Regions</a>
+                <a href="contact.html" class="btn secondary" aria-label="Plan a trip">Plan a trip</a>
+            </div>
+            <div class="hero-note">Free cancellation · Local experts · Secure bookings</div>
+        </div>
+    </section>
+
+    <!-- middle section -->
+
+
+
+    <!-- GALLERY VISUAL SECTION -->
+    <section id="gallery" class="gallery-visual">
+        <div class="turbo">
+            <div class="gallery-visual-ctn">
+                <h2>Tour Highlights</h2>
+                <p>Handpicked beach moments and highlights — curated images and experiences selected for quality and
+                    lasting memories.Sun-soaked stories captured with intention — effortless beauty, authentic joy, and moments worth returning to.</p>
+            </div>
+
+        </div>
+        <div class="masonry-grid">
+            <div class="grid-item" tabindex="0" data-id="b1" data-title="Cliffs at Dawn" data-price="199"
+                data-rating="4.8"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrUEwTA_0c9cuzkrI6daqRlb4XvES_ioa42Q&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrUEwTA_0c9cuzkrI6daqRlb4XvES_ioa42Q&s"
+                    alt="Cliffs at Dawn">
+                <div class="card-info">
+                    <h3>Cliffs at Dawn</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$199</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b1" data-title="Cliffs at Dawn" data-price="199"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrUEwTA_0c9cuzkrI6daqRlb4XvES_ioa42Q&s"
+                        data-rating="4.8">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b2" data-title="Sandy Cove" data-price="129" data-rating="4.5"
+                data-img="https://swmichigan.org/image/3437/web">
+                <img src="https://swmichigan.org/image/3437/web" alt="Sandy Cove">
+                <div class="card-info">
+                    <h3>Sandy Cove</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$129</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b2" data-title="Sandy Cove" data-price="129"
+                        data-img="https://swmichigan.org/image/3437/web" data-rating="4.5">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b3" data-title="Hidden Lagoon" data-price="159"
+                data-rating="4.6"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaAkJ-aFAONIHkaWFoZwOWGo2hAFGWu-HHqw&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaAkJ-aFAONIHkaWFoZwOWGo2hAFGWu-HHqw&s"
+                    alt="Hidden Lagoon">
+                <div class="card-info">
+                    <h3>Hidden Lagoon</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$159</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b3" data-title="Hidden Lagoon" data-price="159"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaAkJ-aFAONIHkaWFoZwOWGo2hAFGWu-HHqw&s"
+                        data-rating="4.6">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b4" data-title="Coral Bay" data-price="179" data-rating="4.7"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAyBOJ50NYQBKnVeUxR8bVR_GZaZCLBvXmVw&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAyBOJ50NYQBKnVeUxR8bVR_GZaZCLBvXmVw&s"
+                    alt="Coral Bay">
+                <div class="card-info">
+                    <h3>Coral Bay</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$179</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b4" data-title="Coral Bay" data-price="179"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAyBOJ50NYQBKnVeUxR8bVR_GZaZCLBvXmVw&s"
+                        data-rating="4.7">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b5" data-title="Paradise Resort" data-price="249"
+                data-rating="4.9"
+                data-img="https://www.shutterstock.com/image-photo/paradise-beach-resort-palm-trees-600nw-2463213495.jpg">
+                <img src="https://www.shutterstock.com/image-photo/paradise-beach-resort-palm-trees-600nw-2463213495.jpg"
+                    alt="Paradise Resort">
+                <div class="card-info">
+                    <h3>Paradise Resort</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★★</div>
+                        <div class="price">$249</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b5" data-title="Paradise Resort" data-price="249"
+                        data-img="https://www.shutterstock.com/image-photo/paradise-beach-resort-palm-trees-600nw-2463213495.jpg"
+                        data-rating="4.9">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b6" data-title="Harbor View" data-price="139" data-rating="4.4"
+                data-img="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/94/29/cf/caption.jpg?w=500&h=400&s=1">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/94/29/cf/caption.jpg?w=500&h=400&s=1"
+                    alt="Harbor View">
+                <div class="card-info">
+                    <h3>Harbor View</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$139</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b6" data-title="Harbor View" data-price="139"
+                        data-img="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/94/29/cf/caption.jpg?w=500&h=400&s=1"
+                        data-rating="4.4">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b7" data-title="Seabreeze" data-price="149" data-rating="4.5"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI4CvhWl6puGqZj6XdYtyOMU8pBBIJqQpopQ&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI4CvhWl6puGqZj6XdYtyOMU8pBBIJqQpopQ&s"
+                    alt="Seabreeze">
+                <div class="card-info">
+                    <h3>Seabreeze</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$149</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b7" data-title="Seabreeze" data-price="149"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI4CvhWl6puGqZj6XdYtyOMU8pBBIJqQpopQ&s"
+                        data-rating="4.5">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b8" data-title="Blue Horizon" data-price="169"
+                data-rating="4.6"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtdDoXzyZUxmoRu9RtSK1mkV8mbfcJY7jb1A&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtdDoXzyZUxmoRu9RtSK1mkV8mbfcJY7jb1A&s"
+                    alt="Blue Horizon">
+                <div class="card-info">
+                    <h3>Blue Horizon</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$169</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b8" data-title="Blue Horizon" data-price="169"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtdDoXzyZUxmoRu9RtSK1mkV8mbfcJY7jb1A&s"
+                        data-rating="4.6">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b9" data-title="Sunset Point" data-price="189"
+                data-rating="4.7"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr2HF-YBtoAEjVZjOcWFIJ_Nq_GYJcPfvwqQ&s">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr2HF-YBtoAEjVZjOcWFIJ_Nq_GYJcPfvwqQ&s"
+                    alt="Sunset Point">
+                <div class="card-info">
+                    <h3>Sunset Point</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$189</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b9" data-title="Sunset Point" data-price="189"
+                        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr2HF-YBtoAEjVZjOcWFIJ_Nq_GYJcPfvwqQ&s"
+                        data-rating="4.7">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="grid-item" tabindex="0" data-id="b10" data-title="Lagoon Point" data-price="169"
+                data-rating="4.5"
+                data-img="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+                    alt="Lagoon Point">
+                <div class="card-info">
+                    <h3>Lagoon Point</h3>
+                    <div class="meta">
+                        <div class="stars">★★★★☆</div>
+                        <div class="price">$169</div>
+                    </div>
+                    <button class="btn add-to-cart" data-id="b10" data-title="Lagoon Point" data-price="169"
+                        data-img="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+                        data-rating="4.5">Add to cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="package">
+        <div class="package-ctn">
+            <div class="package-year">2026</div>
+            <h1 class="package-title"><span>Discover</span> <span
+                    class="accent">Beaches</span><br><span>Worldwide</span></h1>
+            <p class="package-lead">Our handpicked top 1% of places, stays, and experiences — inspired and rated by
+                travelers like you.</p>
+            <div class="package-actions">
+                <a href="gallery.html" class="btn cta">Explore Regions</a>
+                <a href="contact.html" class="btn get-in-touch">Plan your trip</a>
+            </div>
+        </div>
+        <div class="package-img">
+            <img id="img-3"
+                src="https://timesofsandiego.com/wp-content/uploads/2025/06/AdobeStock_577199508-1-scaled.jpeg" alt="">
+            <img id="img-1"
+                src="https://assets.vogue.com/photos/679077a6ca37e1e07b262522/master/w_1600%2Cc_limit/2148725558"
+                alt="">
+            <img id="img-2"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZRcouqmApGaXxMMcu5HC12M75uTBVO31x7w&s"
+                alt="">
+        </div>
+    </section>
+
+    <script src="js/gallery-slider.js"></script>
+
+    <script>
+        // Slider
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function nextSlide() {
+            slides.forEach((slide, index) => {
+                slide.style.opacity = 0;
+                slide.style.transform = "scale(1.05)";
+            });
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].style.opacity = 1;
+            slides[currentSlide].style.transform = "scale(1)";
+        }
+
+        if (slides.length > 0) {
+            // show initial slide
+            slides.forEach(s => { s.style.opacity = 0; s.style.transform = "scale(1.05)"; });
+            slides[currentSlide].style.opacity = 1;
+            slides[currentSlide].style.transform = "scale(1)";
+            setInterval(nextSlide, 5000);
+        }
+
+        // Navbar scroll effect
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- Feedback start -->
+    <div class="page-wrapper">
+        <div class="feedback-card">
+
+            <!-- Header -->
+            <div class="header">
+                <h2>Give feedback</h2>
+                <p>Tell us what you think about your search experience.</p>
+            </div>
+
+            <!-- Rating Options -->
+            <div class="ratings">
+                <div class="rating">
+                    <span>😠</span>
+                    <p>Terrible</p>
+                </div>
+                <div class="rating">
+                    <span>🙁</span>
+                    <p>Bad</p>
+                </div>
+                <div class="rating">
+                    <span>😐</span>
+                    <p>Okay</p>
+                </div>
+                <div class="rating active">
+                    <span>🙂</span>
+                    <p>Good</p>
+                </div>
+                <div class="rating">
+                    <span>😄</span>
+                    <p>Amazing</p>
+                </div>
+            </div>
+
+            <!-- Comment Box -->
+            <div class="comment-section">
+                <label for="comment">What are the main reasons for your rating?</label>
+                <textarea id="comment" placeholder="Write your feedback here..."></textarea>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="checkboxes">
+                <label class="checkbox">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    You may contact me about this feedback. Read our
+                    <a href="#">Privacy Policy</a>.
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    I’d like to join the research group and help improve the product.
+                    <a href="#">Learn more</a>.
+                </label>
+            </div>
+
+            <!-- Actions -->
+            <div class="actions">
+                <button class="btn cancel">Cancel</button>
+                <button class="btn submit">Submit</button>
+            </div>
+
+        </div>
+    </div>
+    <!-- Feedback end -->
+
+    <!-- SIGN UP / LOGIN MODALS -->
+    <div class="auth-modal" id="signupModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+            <button class="modal-close" data-target="signupModal" aria-label="Close">✕</button>
+            <h3 id="signupTitle">Create an account</h3>
+            <form id="signUpForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="suEmail" required />
+                </label>
+                <label>Full name
+                    <input type="text" id="suName" required />
+                </label>
+                <label>Password
+                    <input type="password" id="suPassword" required />
+                </label>
+                <div class="form-msg" id="suMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="signupModal">Cancel</button>
+                    <button type="submit" class="btn submit">Create account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal" id="loginModal" aria-hidden="true">
+        <div class="auth-modal-content" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button class="modal-close" data-target="loginModal" aria-label="Close">✕</button>
+            <h3 id="loginTitle">Welcome back</h3>
+            <form id="loginForm" class="auth-form">
+                <label>Email
+                    <input type="email" id="liEmail" required />
+                </label>
+                <label>Password
+                    <input type="password" id="liPassword" required />
+                </label>
+                <div class="form-msg" id="liMsg" role="status" aria-live="polite"></div>
+                <div class="form-actions">
+                    <button type="button" class="btn cancel modal-close" data-target="loginModal">Cancel</button>
+                    <button type="submit" class="btn submit">Sign in</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer: white card on light grey background (revised) -->
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-card" role="contentinfo">
+            <!-- Top area -->
+            <div class="footer-top">
+                <div class="top-left">
+                    <div class="logo-block">
+                        <div class="footer-logo">
+                            <span class="brand">BeautyOfBeaches</span>
+                        </div>
+                        <div class="logo-divider" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="footer-tagline">Discover Beaches all over the Globe.</div>
+            </div>
+
+            <!-- Middle area -->
+            <div class="footer-middle">
+                <div class="footer-columns">
+                    <div class="col">
+                        <h4>Purpose</h4>
+                        <ul>
+                            <li><a href="#">Traveling</a></li>
+                            <li><a href="#">Information</a></li>
+                            <li><a href="#">Awareness</a></li>
+                            <li><a href="#">Help</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Website</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Categories</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col">
+                        <h4>Contact Us</h4>
+                        <ul class="contact-list">
+                            <li><span class="ci mail" aria-hidden="true">✉</span><span>BeautyOfBeaches@gmail.com</span>
+                            </li>
+                            <li><span class="ci phone" aria-hidden="true">☎</span><span>+55 11 4000 0000</span></li>
+                            <li><span class="ci pin" aria-hidden="true">📍</span><span>On Social Media</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-controls" aria-hidden="false">
+                    <button class="lang-pill" aria-label="Select language">
+                        <span class="globe" aria-hidden="true">🌐</span>
+                        <span class="lang">PT‑BR</span>
+                        <span class="caret" aria-hidden="true">▾</span>
+                    </button>
+
+                    <div class="social-row" aria-label="Redes sociais">
+                        <a class="social-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider light" aria-hidden="true"></div>
+
+            <!-- Bottom area -->
+            <div class="footer-bottom">
+                <div class="copyright">© 2025 BeautyOfBeaches. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms and conditions</a>
+                    <a href="#">Privacy and policies</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
